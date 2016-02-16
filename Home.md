@@ -1,8 +1,8 @@
-Welcome to the TCAlertView wiki!
+### Welcome to the TCAlertView wiki!
 
 TCAlertView is alternative of UIAlertView,main feature is you can no need to implement alerview delegate for identify which button was tap
 
-# **feature of TCAlertView**
+### # **Feature of TCAlertView**
 * Toast Message Without Button
 * Toast Message With Button
 * UIAlertView With One Button
