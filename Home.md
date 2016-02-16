@@ -10,8 +10,5 @@ TCAlertView is alternative of UIAlertView,main feature is you can no need to imp
 * UIAlertView With Multiple Button
 
 **1. Toast Message Without Button*
-<br/><br/>
-[[TCAlertView sharedInstance] show:@"Toast Messahe" message:@"This toast message" buttonTitles:@[] interval:3.0f btnClick:^(int buttonIndex) {
-                NSLog(@"button Index %d",buttonIndex);
-            }]
+![toast message](https://raw.githubusercontent.com/technocracker/TCAlertView/0ce2174168ee0242b0b2f984b9f3c7de45a465e7/TCAlertView/toast.png)
 
