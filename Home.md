@@ -20,6 +20,7 @@ These instructions will get you a copy TCAlertView.h and TCAlertView.m  iles in 
       NSLog(@"button Index %d",buttonIndex);
   }];
 ```
+![Toast message](https://github.com/technocracker/TCAlertView/blob/master/doc/toast%20messge.png)
 
 * Toast Message With Button
 ```
@@ -27,6 +28,7 @@ These instructions will get you a copy TCAlertView.h and TCAlertView.m  iles in 
                 NSLog(@"button Index %d",buttonIndex);
             }];
 ```
+![one or more button](https://github.com/technocracker/TCAlertView/blob/master/doc/one%20or%20two%20button.png)
 * UIAlertView With One Button
 ```
  [[TCAlertView sharedInstance] show:@"Title" message:@"TCAlertView Message With One Button" buttonTitles:@[@"Ok"] btnClick:^(int buttonIndex) {
@@ -47,3 +49,5 @@ These instructions will get you a copy TCAlertView.h and TCAlertView.m  iles in 
                 NSLog(@"button Index %d",buttonIndex);
             }];
 ```
+
+![Multiple button](https://github.com/technocracker/TCAlertView/blob/master/doc/multiple%20button.png)
