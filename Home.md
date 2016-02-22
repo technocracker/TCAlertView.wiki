@@ -4,8 +4,8 @@ TCAlertView is alternative of UIAlertView,main feature is you can no need to imp
 
 ## Getting Started
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
-
+These instructions will get you a copy TCAlertView.h and TCAlertView.m  iles in ypur project up and running on your local machine for development and testing purposes. See the following code that describe, how to use TCAlertView control
+  
 ## Feature of TCAlertView
 
 * Toast Message Without Button
